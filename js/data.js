@@ -214,17 +214,6 @@ const PUBLICATIONS = [
   },
   {
     status: 'submitted',
-    id: 'advmat-ferroelectric',
-    short: 'Ferroelectric materials for flexible electronics', // 짧은 이름
-    title: 'Functional Properties and Strategies of Ferroelectric Materials for Flexible Electronics',
-    authors: 'Junseok Lee†, ..., **Doohyun J. Lee†**, ..., Mingyu Sang*',
-    venue: 'Advanced Materials',
-    type: 'review',
-    role: 'first',
-    affil: 'gatech',
-  },
-  {
-    status: 'submitted',
     id: 'advmat-h2-nanogap',
     short: 'Stretchable wireless hydrogen monitoring with palladium nanogap sensors', // 짧은 이름
     title: 'A Stretchable Bio-Integrated System for Wireless Hydrogen Monitoring with Silicon Nanomembrane Transistor-Amplified Palladium Nanogap Sensors',
@@ -233,6 +222,17 @@ const PUBLICATIONS = [
     type: 'research',
     role: 'co',
     affil: 'yonsei',
+  },
+  {
+    status: 'submitted',
+    id: 'advmat-ferroelectric',
+    short: 'Ferroelectric materials for flexible electronics', // 짧은 이름
+    title: 'Functional Properties and Strategies of Ferroelectric Materials for Flexible Electronics',
+    authors: 'Junseok Lee†, ..., **Doohyun J. Lee†**, ..., Mingyu Sang*',
+    venue: 'Advanced Materials',
+    type: 'review',
+    role: 'first',
+    affil: 'gatech',
   },
 
   /* ---------- In preparation ---------- */
