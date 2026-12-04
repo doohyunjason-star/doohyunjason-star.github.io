@@ -203,11 +203,11 @@ const PUBLICATIONS = [
   /* ---------- Submitted ---------- */
   {
     status: 'submitted',
-    id: 'science-au-doping',
-    short: 'Laser-induced gold doping of silicon for core temperature sensing', // 짧은 이름
-    title: 'Laser-Induced Gold Doping of Single-Crystalline Silicon for Wearable Core Temperature Sensing',
+    id: 'natelectron-au-doping',
+    short: 'Laser-induced gold doping of silicon for core temperature monitoring', // 짧은 이름
+    title: 'Laser-Induced Gold Doping of Single-Crystalline Silicon for Wearable Core Temperature Monitoring',
     authors: 'Kyubeen Kim†, **Doohyun J. Lee†**, Sang Hoon Park†, Jongwoon Shin†, ..., Mingyu Sang*, Ju Young Lee*, Ki Jun Yu*',
-    venue: 'Science',
+    venue: 'Nature Electronics',
     type: 'research',
     role: 'first',
     affil: 'yonsei',
@@ -222,6 +222,17 @@ const PUBLICATIONS = [
     type: 'review',
     role: 'first',
     affil: 'gatech',
+  },
+  {
+    status: 'submitted',
+    id: 'advmat-h2-nanogap',
+    short: 'Stretchable wireless hydrogen monitoring with palladium nanogap sensors', // 짧은 이름
+    title: 'A Stretchable Bio-Integrated System for Wireless Hydrogen Monitoring with Silicon Nanomembrane Transistor-Amplified Palladium Nanogap Sensors',
+    authors: 'Jongwoon Shin, ..., **Doohyun J. Lee**, ..., Ki Jun Yu*',
+    venue: 'Advanced Materials',
+    type: 'research',
+    role: 'co',
+    affil: 'yonsei',
   },
 
   /* ---------- In preparation ---------- */
@@ -261,16 +272,6 @@ const PUBLICATIONS = [
     short: 'LED-integrated flexible neural probe', // 짧은 이름
     title: 'LED-Integrated Flexible Neural Probe for Simultaneous Stimulation and Recording of Electrophysiological Signals',
     authors: 'Ju Young Lee†, ..., **Doohyun J. Lee**, ..., Ki Jun Yu*',
-    type: 'research',
-    role: 'co',
-    affil: 'yonsei',
-  },
-  {
-    status: 'in-prep',
-    id: 'prep-pd-h2-tft',
-    short: 'Palladium-gate thin-film silicon transistor for hydrogen sensing', // 짧은 이름
-    title: 'Thin-Film Silicon Transistors with a Nanostructured Palladium Gate for a Wearable Hydrogen Gas Sensing System',
-    authors: 'Dongjun Cho†, ..., **Doohyun J. Lee**, ..., Ki Jun Yu*',
     type: 'research',
     role: 'co',
     affil: 'yonsei',
