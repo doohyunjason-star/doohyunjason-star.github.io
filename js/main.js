@@ -470,14 +470,17 @@
           .join('')}
       </ol>`;
 
-    $('#eduTimeline').innerHTML = timeline(EDUCATION, (e) => ({
+    const education = timeline(EDUCATION, (e) => ({
       sub: escapeHtml(e.institution),
       h4: `${escapeHtml(e.degree)}${e.advisor ? `<br><span class="edu-advisor">Advisor: ${escapeHtml(e.advisor)}</span>` : ''}`,
     }));
-    $('#expTimeline').innerHTML = timeline(EXPERIENCE, (e) => ({
+    const experience = timeline(EXPERIENCE, (e) => ({
       sub: escapeHtml(e.position),
       h4: `${escapeHtml(e.place)}${e.lab ? `<br><span class="edu-lab">${escapeHtml(e.lab)}</span>` : ''}`,
     }));
+    // Home 과 Personal / CV 두 탭에 같은 내용을 채운다
+    $$('[data-timeline="education"]').forEach((el) => { el.innerHTML = education; });
+    $$('[data-timeline="experience"]').forEach((el) => { el.innerHTML = experience; });
 
     const btn = $('#cvDownload');
     if (SITE.cvUrl) {

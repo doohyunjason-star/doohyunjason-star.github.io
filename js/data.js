@@ -248,12 +248,12 @@ const PUBLICATIONS = [
   },
   {
     status: 'in-prep',
-    id: 'prep-ir-photodiode',
-    short: 'Implantable infrared photodiode for neural modulation', // 짧은 이름
-    title: 'Fully Implantable Photodiode for Optoelectronic Neural Modulation with Infrared Light',
-    authors: 'Ju Young Lee†, **Doohyun J. Lee†**, ..., Ki Jun Yu*',
+    id: 'prep-led-probe',
+    short: 'LED-integrated flexible neural probe', // 짧은 이름
+    title: 'LED-Integrated Flexible Neural Probe for Simultaneous Stimulation and Recording of Electrophysiological Signals',
+    authors: 'Ju Young Lee†, ..., **Doohyun J. Lee**, ..., Ki Jun Yu*',
     type: 'research',
-    role: 'first',
+    role: 'co',
     affil: 'yonsei',
   },
   {
@@ -268,12 +268,12 @@ const PUBLICATIONS = [
   },
   {
     status: 'in-prep',
-    id: 'prep-led-probe',
-    short: 'LED-integrated flexible neural probe', // 짧은 이름
-    title: 'LED-Integrated Flexible Neural Probe for Simultaneous Stimulation and Recording of Electrophysiological Signals',
-    authors: 'Ju Young Lee†, ..., **Doohyun J. Lee**, ..., Ki Jun Yu*',
+    id: 'prep-ir-photodiode',
+    short: 'Implantable infrared photodiode for neural modulation', // 짧은 이름
+    title: 'Fully Implantable Photodiode for Optoelectronic Neural Modulation with Infrared Light',
+    authors: 'Ju Young Lee†, **Doohyun J. Lee†**, ..., Ki Jun Yu*',
     type: 'research',
-    role: 'co',
+    role: 'first',
     affil: 'yonsei',
   },
 ];

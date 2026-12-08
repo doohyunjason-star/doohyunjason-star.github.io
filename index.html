@@ -325,7 +325,22 @@
           </div>
         </div>
 
-        <h2 class="section-label">Research Interests</h2>
+        <!-- Personal / CV 탭과 같은 내용. data.js 의 EDUCATION / EXPERIENCE 만 고치면 두 탭에 함께 반영됩니다. -->
+        <h2 class="section-label">Academic Background</h2>
+        <div class="cv-grid">
+          <div class="cv-profile-card" data-reveal>
+            <div class="card-icon" aria-hidden="true"><span>🎓</span></div>
+            <h3 class="card-label">Education</h3>
+            <div data-timeline="education"><!-- data.js → EDUCATION --></div>
+          </div>
+          <div class="cv-profile-card" data-reveal>
+            <div class="card-icon" aria-hidden="true"><span>🔬</span></div>
+            <h3 class="card-label">Research Experience</h3>
+            <div data-timeline="experience"><!-- data.js → EXPERIENCE --></div>
+          </div>
+        </div>
+
+        <h2 class="section-label section-label--spaced">Research Interests</h2>
         <div class="interests-grid" id="homeInterests">
           <!-- data.js → INTERESTS -->
         </div>
@@ -394,12 +409,12 @@
           <div class="cv-profile-card" data-reveal>
             <div class="card-icon" aria-hidden="true"><span>🎓</span></div>
             <h3 class="card-label">Education</h3>
-            <div id="eduTimeline"><!-- data.js → EDUCATION --></div>
+            <div data-timeline="education"><!-- data.js → EDUCATION --></div>
           </div>
           <div class="cv-profile-card" data-reveal>
             <div class="card-icon" aria-hidden="true"><span>🔬</span></div>
             <h3 class="card-label">Research Experience</h3>
-            <div id="expTimeline"><!-- data.js → EXPERIENCE --></div>
+            <div data-timeline="experience"><!-- data.js → EXPERIENCE --></div>
           </div>
         </div>
 
