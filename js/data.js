@@ -523,3 +523,44 @@ const EXPERIENCE = [
     affil: 'yonsei',
   },
 ];
+
+/* ==========================================================================
+   Relevant Coursework — Personal / CV 탭의 과목 카드 (과목 하나 = 카드 하나, 배열 순서대로 표시)
+   title    : 과목명
+   material : 카드 색 — 'metal'(구리) | 'glass'(글래스) | 'light'(빛) | 'si'(실리콘) | 'heat'(열)
+              Research 탭 단면도의 재료색과 같은 색입니다.
+   overview : 과목에서 다룬 내용 한 문장
+   items    : 세부 항목 — label(굵은 머리말) + text
+   ========================================================================== */
+const COURSEWORK = [
+  {
+    title: 'Microelectronic Systems Packaging',
+    material: 'metal',
+    overview:
+      'Die interconnect technologies, various package substrates, 2.5D/3D heterogeneous integration, electrical and thermal modeling of advanced packages.',
+    items: [
+      { label: 'Electrical', text: 'Impedance-matched high-speed interconnect design with S-parameter and RLGC extraction in Ansys HFSS.' },
+      { label: 'Thermal', text: 'Junction-temperature analysis of an HBM stack with a thermal resistance network under air and microfluidic cooling.' },
+    ],
+  },
+  {
+    title: 'Advanced Glass-Core Packaging',
+    material: 'glass',
+    overview:
+      'Glass interposers and package substrates for 2.5D/3D heterogeneous integration, integrated passives, build-up dielectrics and metallization, thermo-mechanical reliability.',
+    items: [
+      { label: 'Lab', text: 'Double-sided glass panel processing for high-density glass-core substrates, with lab modules from semi-additive RDL to TGV drilling and die embedding.' },
+      { label: 'Modeling', text: 'Signal integrity simulation in Keysight ADS and Ansys HFSS with mixed-mode S-parameter extraction, and thermal stress analysis around a glass-embedded die.' },
+    ],
+  },
+  {
+    title: 'Photonics for AI',
+    material: 'light',
+    overview:
+      'AI data-center network architectures, optical interconnects and DSP, photonic devices on silicon and emerging platforms, PDK-based photonic IC design.',
+    items: [
+      { label: 'Modeling', text: 'Waveguide mode and bend-loss analysis with FDTD and FDE solvers, and IM/DD and coherent link simulation in Ansys Lumerical.' },
+      { label: 'Design', text: 'Development of an 8×8 thermo-optic MZI switch chip with edge-coupled fiber I/O, from GDSFactory layout to KLayout DRC.' },
+    ],
+  },
+];

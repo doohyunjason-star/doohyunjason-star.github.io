@@ -450,6 +450,24 @@
     applyNewsFilters();
   }
 
+  // Relevant Coursework — 과목 카드 (data.js → COURSEWORK)
+  function renderCoursework() {
+    const box = $('#cvCoursework');
+    if (!box || typeof COURSEWORK === 'undefined') return;
+    box.innerHTML = COURSEWORK.map((c) => `
+      <article class="cw-card" data-material="${escapeHtml(c.material || 'metal')}" data-reveal>
+        <div class="cw-head">
+          <h3 class="cw-title">${escapeHtml(c.title)}</h3>
+        </div>
+        <div class="cw-body">
+          <p class="cw-overview">${escapeHtml(c.overview)}</p>
+          <dl class="cw-items">
+            ${(c.items || []).map((i) => `<div class="cw-item"><dt>${escapeHtml(i.label)}</dt><dd>${escapeHtml(i.text)}</dd></div>`).join('')}
+          </dl>
+        </div>
+      </article>`).join('');
+  }
+
   function renderCV() {
     const timeline = (items, map) => `
       <ol class="edu-timeline">
@@ -1205,6 +1223,7 @@
   renderJournalMetrics();
   renderNews();
   renderCV();
+  renderCoursework();
   bindPublicationInteractions();
   bindJournalMetricInteractions();
   bindStickySidebar();
