@@ -1966,10 +1966,10 @@ main {
 
 /* ---------- 11. Relevant Coursework (Personal / CV) ----------
    과목 하나 = 가로로 긴 카드 하나. 왼쪽: 과목명, 오른쪽: 개요 + 세부 항목.
-   카드 색(--cw)은 Research 탭 단면도의 재료색 (data.js → COURSEWORK[].material). */
+   카드 색(--cw)은 모든 과목이 같은 색(사이트 accent)을 쓴다. */
 .cw-list { display: grid; gap: 18px; }
 .cw-card {
-  --cw: var(--rs-metal);
+  --cw: var(--accent);
   --cw-ink: color-mix(in srgb, var(--cw) 62%, var(--text-primary));
   position: relative;
   display: grid;
@@ -1983,14 +1983,8 @@ main {
   overflow: hidden;
   transition: box-shadow 0.4s ease, border-color 0.4s ease, background-color 0.4s ease;
 }
-.cw-card[data-material="glass"] { --cw: #3F9DB8; }
-.cw-card[data-material="light"] { --cw: #8A6FE0; }
-.cw-card[data-material="si"]    { --cw: var(--rs-si); }
-.cw-card[data-material="heat"]  { --cw: var(--rs-heat); }
-:root[data-theme="dark"] .cw-card[data-material="glass"] { --cw: #7CCBE0; }
-:root[data-theme="dark"] .cw-card[data-material="light"] { --cw: var(--rs-light); }
 
-/* 왼쪽 재료색 띠 — hover 시 넓어지며 카드에 색이 옅게 번진다 */
+/* 왼쪽 색 띠 — hover 시 넓어지며 카드에 색이 옅게 번진다 */
 .cw-card::before {
   content: '';
   position: absolute;
@@ -2026,6 +2020,7 @@ main {
 .cw-item:last-child { padding-bottom: 0; }
 .cw-item dt { font-size: 0.86rem; font-weight: 700; color: var(--cw-ink); }
 .cw-item dd { font-size: 0.88rem; line-height: 1.6; color: var(--text-primary); }
+.cw-item dd strong, .cw-overview strong { font-weight: 700; color: var(--text-primary); }
 
 @media (max-width: 768px) {
   .cw-card { grid-template-columns: 1fr; padding: 24px 22px 24px 28px; gap: 16px; }

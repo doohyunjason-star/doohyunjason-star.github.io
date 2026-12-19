@@ -454,15 +454,17 @@
   function renderCoursework() {
     const box = $('#cvCoursework');
     if (!box || typeof COURSEWORK === 'undefined') return;
+    // **키워드** → <strong>키워드</strong> (escape 후에 변환)
+    const rich = (s) => escapeHtml(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
     box.innerHTML = COURSEWORK.map((c) => `
-      <article class="cw-card" data-material="${escapeHtml(c.material || 'metal')}" data-reveal>
+      <article class="cw-card" data-reveal>
         <div class="cw-head">
           <h3 class="cw-title">${escapeHtml(c.title)}</h3>
         </div>
         <div class="cw-body">
-          <p class="cw-overview">${escapeHtml(c.overview)}</p>
+          <p class="cw-overview">${rich(c.overview)}</p>
           <dl class="cw-items">
-            ${(c.items || []).map((i) => `<div class="cw-item"><dt>${escapeHtml(i.label)}</dt><dd>${escapeHtml(i.text)}</dd></div>`).join('')}
+            ${(c.items || []).map((i) => `<div class="cw-item"><dt>${escapeHtml(i.label)}</dt><dd>${rich(i.text)}</dd></div>`).join('')}
           </dl>
         </div>
       </article>`).join('');
