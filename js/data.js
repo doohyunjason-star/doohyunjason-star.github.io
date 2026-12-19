@@ -89,12 +89,17 @@ const INTERESTS = [
   },
   {
     id: 'optics',
-    title: 'Microscale Cooling & Glass Packaging',
+    title: '3D Interconnects & Thermal Management',
     icon: 'assets/img/optics-icon.webp',
     background: 'assets/img/optics.webp',
     short:
-      'Microscale thermal management and glass-based packaging platforms for next-generation high-performance electronic systems.',
-    keywords: ['Thermal Management', 'Glass Core Substrates', 'Glass Interposers', 'Through-Glass Vias'],
+      '3D interconnect technologies and thermal management for next-generation high-performance electronic systems.',
+    keywords: [
+      'High-Density TSVs',
+      'Bridge Chiplets & Glass Substrates',
+      'Cryogenic Interconnects',
+      'Thermal Materials & Cooling Structures',
+    ],
   },
   {
     id: 'flexible',
