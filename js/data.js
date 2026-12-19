@@ -82,23 +82,23 @@ const INTERESTS = [
       'Semiconductor advanced packaging and heterogeneous integration technologies — design, fabrication, and reliability of emerging package platforms.',
     keywords: [
       '2.5D/3D Heterogeneous Integration',
-      'System-Technology Co-Optimization (STCO)',
+      'System-Technology Co-\u2060Optimization (STCO)',
       'Interconnect Technology',
       ['Signal Integrity', 'Power Integrity'],
     ],
   },
   {
     id: 'optics',
-    title: '3D Interconnects & Thermal Management',
+    title: '3D Interconnects & Thermal\u00A0Management', // \u00A0 = 줄바꿈 없는 공백: "Thermal Management" 가 항상 같은 줄에 붙음
     icon: 'assets/img/optics-icon.webp',
     background: 'assets/img/optics.webp',
     short:
       '3D interconnect technologies and thermal management for next-generation high-performance electronic systems.',
     keywords: [
       'High-Density TSVs',
-      'Bridge Chiplets & Glass Substrates',
+      'Bridge Chiplets & Glass\u00A0Substrates',
       'Cryogenic Interconnects',
-      'Thermal Materials & Cooling Structures',
+      'Thermal Materials & Cooling\u00A0Structures',
     ],
   },
   {

@@ -618,6 +618,24 @@ main {
   .interest-card--cv .interest-keywords { align-self: start; }
   /* 제목이 짧아도 유리판 안에서 위로 쏠리지 않게 세로 가운데에 둔다 */
   .interest-card--cv .card-text-glass { display: flex; align-items: center; }
+
+  /* Home 탭: 카드가 <button> 이라 내용이 세로 가운데로 몰려 아이콘 높이가 카드마다 달랐다.
+     아이콘 · 제목 · 설명이 세 카드에서 같은 높이에 오도록 행을 공유한다 */
+  .interest-card--link {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
+  }
+  .interest-card--link .card-text-glass {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .interest-card--link h3 { align-self: center; } /* 한 줄짜리 제목은 두 줄 자리의 가운데에 */
+  .interest-card--link p { align-self: start; }
 }
 
 /* Publication snapshot (home) */
