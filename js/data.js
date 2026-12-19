@@ -103,7 +103,7 @@ const INTERESTS = [
     background: 'assets/img/flexible.webp',
     short:
       'Heterogeneous integration of electronic materials for thin-film devices and bio-integrated electronics.',
-    keywords: ['Silicon Nanomembranes', 'Thin-Film Devices', 'Bio-Integrated Electronics', 'Wearable Electronics'],
+    keywords: ['Thin-Film Devices', 'Bio-Integrated Electronics', 'Silicon Nanomembranes', 'Wearable / Implantable Electronics'],
   },
 ];
 
