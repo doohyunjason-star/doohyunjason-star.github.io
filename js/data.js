@@ -79,7 +79,7 @@ const INTERESTS = [
     icon: 'assets/img/packaging-icon.webp',
     background: 'assets/img/packaging.webp',
     short:
-      'Semiconductor advanced packaging and heterogeneous integration technologies — design, fabrication, and reliability of emerging package platforms.',
+      '2.5D/3D heterogeneous integration and system-technology co-\u2060optimization (STCO), covering interconnect technology and signal/power integrity.',
     keywords: [
       '2.5D/3D Heterogeneous Integration',
       'System-Technology Co-\u2060Optimization (STCO)',
@@ -107,7 +107,7 @@ const INTERESTS = [
     icon: 'assets/img/flexible-icon.webp',
     background: 'assets/img/flexible.webp',
     short:
-      'Heterogeneous integration of electronic materials for thin-film devices and bio-integrated electronics.',
+      'Electronic materials and thin-film devices for bio-integrated electronics, including wearable and implantable devices for biomedical applications.',
     keywords: ['Electronic Materials & Thin-\u2060Film\u00A0Devices', 'Bio-Integrated Electronics', 'Silicon Nanomembranes', 'Wearable / Implantable Devices for\u00A0Biomedical\u00A0Applications'],
   },
 ];
