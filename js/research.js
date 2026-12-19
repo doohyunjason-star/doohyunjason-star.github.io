@@ -91,6 +91,8 @@
     $('#rsCaption').textContent = noHover.matches ? R.hint.touch : R.hint.hover;
     $('#rsCaption').classList.add('rs-caption--hint');
 
+    // **키워드** → <strong>키워드</strong> (escape 후에 변환). 칸마다 2~3개만 굵게
+    const rich = (s) => escapeHtml(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
     // 주제별 행 — 두 칸 모두 문장(summary). 연세 칸에 refs/prep 이 있으면 목록(3건 + 펼치기)도 붙인다
     $('#rsThreads').innerHTML = R.threads
       .map((t) => {
@@ -107,7 +109,7 @@
         </div>
         <div class="rs-cell" ${affilStyle('yonsei')}>
           <span class="rs-cell-label">${escapeHtml(R.cellLabels.yonsei)}</span>
-          ${y.summary ? `<p class="rs-cell-summary">${escapeHtml(y.summary)}</p>` : ''}
+          ${y.summary ? `<p class="rs-cell-summary">${rich(y.summary)}</p>` : ''}
           ${shown.length ? `<ul class="rs-refs">${shown.join('')}</ul>` : ''}
           ${hidden.length ? `
           <ul class="rs-refs rs-refs--more" id="rs-more-${t.id}" hidden>${hidden.join('')}</ul>
@@ -117,7 +119,7 @@
         </div>
         <div class="rs-cell rs-cell--gt" ${affilStyle('gatech')}>
           <span class="rs-cell-label">${escapeHtml(R.cellLabels.gatech)}</span>
-          <p class="rs-cell-summary">${escapeHtml(t.gatech.summary)}</p>
+          <p class="rs-cell-summary">${rich(t.gatech.summary)}</p>
         </div>
       </article>`;
       })

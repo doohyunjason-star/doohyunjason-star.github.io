@@ -217,6 +217,7 @@
 .rs-row:hover .rs-cell::after { opacity: 1; }
 .rs-cell-label { display: block; margin-bottom: 8px; font-size: 1.08rem; font-weight: 700; line-height: 1.35; color: var(--affil-color-start, var(--text-muted)); }
 .rs-cell-summary { font-size: 0.98rem; line-height: 1.65; color: var(--text-primary); }
+.rs-cell-summary strong { font-weight: 700; color: var(--affil-color-start, inherit); } /* 굵은 키워드는 그 칸의 소속 색 */
 .rs-refs { list-style: none; display: grid; gap: 8px; margin-top: 12px; }
 .rs-refs--more { margin-top: 8px; }
 .rs-refs[hidden] { display: none; }   /* display:grid 가 hidden 속성을 덮어쓰지 않도록 */
