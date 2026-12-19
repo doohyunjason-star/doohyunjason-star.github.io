@@ -52,10 +52,10 @@ const RESEARCH = {
       // 칩을 고르면 그림 아래에 나오는 설명 — 이 갈래를 어떻게 연구하는지 한 문장으로
       approach: 'Choosing and shaping the materials that decide how a device works, from doped and nanoparticle-decorated silicon nanomembranes for sensing to glass substrates and thermal materials in a chip package.',
       yonsei: {
-        summary: 'Single-crystalline silicon nanomembranes (SiNMs) combine the mechanical flexibility of a thin film with the high carrier mobility, stability and uniformity of bulk silicon. Since thickness, doping profile and crystal orientation determine their electrical, piezoresistive and thermal responses, the same silicon platform can be engineered for the sensitivity and stability each application requires.',
+        summary: 'Single-crystalline silicon nanomembranes combine the mechanical flexibility of a thin film with the high carrier mobility, stability and uniformity of bulk silicon. Since thickness, doping profile and crystal orientation determine their electrical, piezoresistive and thermal responses, the same silicon platform can be engineered for the sensitivity and stability each application requires.',
       },
       gatech: {
-        summary: 'As chiplet-based AI and HPC systems grow, packages are moving to larger substrates and denser die stacks. Silicon interposers are limited by reticle size and organic substrates by warpage, while heat becomes harder to remove from stacked dies. Glass substrates, with a tunable coefficient of thermal expansion (CTE) and low dielectric loss, and thermal materials that move heat out of the stack efficiently are therefore central to scaling the package.',
+        summary: 'As chiplet-based AI and HPC systems grow, packages are moving to larger substrates and denser die stacks. Silicon interposers are limited by reticle size and organic substrates by warpage, while heat becomes harder to remove from stacked dies. Glass substrates, with a tunable coefficient of thermal expansion and low dielectric loss, and thermal materials that move heat out of the stack efficiently are therefore central to scaling the package.',
       },
     },
     {
@@ -67,7 +67,7 @@ const RESEARCH = {
         summary: 'High-temperature CMOS processes such as thermal oxidation and doping exceed the thermal budget of polymer substrates, so they are completed on the wafer before the silicon is transferred onto a soft substrate. Since yield and reliability are often limited by interfaces and processing rather than by device design, transfer printing, encapsulation and post-transfer fabrication are designed together with the device.',
       },
       gatech: {
-        summary: 'Interconnects are scaling toward finer pitch and higher density, using high-aspect-ratio through-silicon vias (TSVs), Cu-filled through-glass vias (TGVs), fine-pitch redistribution layers (RDLs) and embedded bridge chiplets. At these dimensions, incomplete via filling, warpage and CTE mismatch among Cu, silicon, glass and polymer layers lead to cracking and interfacial delamination. Process uniformity and thermo-mechanical reliability are therefore developed together.',
+        summary: 'Interconnects are scaling toward finer pitch and higher density, using high-aspect-ratio through-silicon vias, Cu-filled through-glass vias, fine-pitch redistribution layers and embedded bridge chiplets. At these dimensions, incomplete via filling, warpage and thermal expansion mismatch among Cu, silicon, glass and polymer layers lead to cracking and interfacial delamination. Process uniformity and thermo-mechanical reliability are therefore developed together.',
       },
     },
     {
@@ -79,7 +79,7 @@ const RESEARCH = {
         summary: 'Integrating thin-film silicon devices into wearable and implantable platforms for biomedical applications requires conformal contact with skin or tissue, stable operation under repeated deformation and long-term protection from biofluids. At the system level, interconnect layout, power delivery and encapsulation often limit performance and lifetime more than the individual devices.',
       },
       gatech: {
-        summary: 'In 2.5D/3D heterogeneous integration, logic chiplets and high-bandwidth memory (HBM) stacks are connected through interposers, bridge chiplets and vertical stacking to operate as a single system. As interconnect density and power density rise, signal integrity, power delivery and cooling structures are co-designed with the package architecture through system-technology co-optimization (STCO). The same approach extends to cryogenic systems, where interconnects must carry many signals with little heat load.',
+        summary: 'In 2.5D/3D heterogeneous integration, logic chiplets and high-bandwidth memory stacks are connected through interposers, bridge chiplets and vertical stacking to operate as a single system. As interconnect density and power density rise, signal integrity, power delivery and cooling structures are co-designed with the package architecture through system-technology co-optimization. The same approach extends to cryogenic systems, where interconnects must carry many signals with little heat load.',
       },
     },
   ],
