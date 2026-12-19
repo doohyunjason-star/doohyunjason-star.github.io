@@ -43,7 +43,7 @@ const HERO_PARAGRAPHS = [
    <a href="https://ece.gatech.edu/directory/muhannad-s-bakir" target="_blank" rel="noopener">Muhannad S. Bakir</a>.
    My research centers on advanced packaging and 2.5D/3D heterogeneous integration for semiconductors,
    spanning packaging technologies all the way from materials and devices to the system level,
-   along with system-technology co-optimization (STCO) for next-generation electronic systems.`,
+   along with system-technology co-optimization for next-generation electronic systems.`,
 
   `I received my B.S. from the School of Electrical and Electronic Engineering at
    <strong class="yonsei">Yonsei University</strong> in 2026.
@@ -79,7 +79,7 @@ const INTERESTS = [
     icon: 'assets/img/packaging-icon.webp',
     background: 'assets/img/packaging.webp',
     short:
-      '2.5D/3D heterogeneous integration and system-technology co-\u2060optimization (STCO), covering interconnect technology and signal/power integrity.',
+      '2.5D/3D heterogeneous integration and system-technology co-\u2060optimization, covering interconnect technology and signal/power integrity.',
     keywords: [
       '2.5D/3D Heterogeneous Integration',
       'System-Technology Co-\u2060Optimization (STCO)',
