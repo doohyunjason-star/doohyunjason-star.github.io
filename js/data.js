@@ -487,7 +487,6 @@ const NEWS_TAGS = {
 /* ==========================================================================
    CV — 학력 / 연구 경력 (current: true 이면 펄스 점으로 강조)
    EDUCATION.advisor : 지도교수 (선택) — 학위 아랫줄에 표시
-   EDUCATION.gpa     : 학점 (선택) — 지도교수 아랫줄에 표시
    EXPERIENCE.lab    : 소속 연구실 이름 (선택) — 학교 아랫줄에 표시
    ========================================================================== */
 const EDUCATION = [
@@ -495,7 +494,6 @@ const EDUCATION = [
     institution: 'Georgia Institute of Technology, USA',
     degree: 'Ph.D. Student in Electrical and Computer Engineering',
     advisor: 'Muhannad S. Bakir',
-    gpa: '4.0/4.0',
     period: 'Sep. 2026 – Present',
     logo: 'assets/img/gatech-logo.webp',
     affil: 'gatech',

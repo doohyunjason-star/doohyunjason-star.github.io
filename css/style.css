@@ -1460,9 +1460,8 @@ main {
   font-size: 0.88rem;
   font-style: italic;
 }
-/* 학력의 지도교수 · 학점 줄 (EDUCATION.advisor / gpa) */
-.edu-content h4 .edu-advisor,
-.edu-content h4 .edu-gpa {
+/* 학력의 지도교수 줄 (EDUCATION.advisor) */
+.edu-content h4 .edu-advisor {
   font-size: 0.85rem;
   color: var(--text-muted);
 }

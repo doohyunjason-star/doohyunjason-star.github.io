@@ -492,7 +492,7 @@
 
     const education = timeline(EDUCATION, (e) => ({
       sub: escapeHtml(e.institution),
-      h4: `${escapeHtml(e.degree)}${e.advisor ? `<br><span class="edu-advisor">Advisor: ${escapeHtml(e.advisor)}</span>` : ''}${e.gpa ? `<br><span class="edu-gpa">GPA: ${escapeHtml(e.gpa)}</span>` : ''}`,
+      h4: `${escapeHtml(e.degree)}${e.advisor ? `<br><span class="edu-advisor">Advisor: ${escapeHtml(e.advisor)}</span>` : ''}`,
     }));
     const experience = timeline(EXPERIENCE, (e) => ({
       sub: escapeHtml(e.position),
