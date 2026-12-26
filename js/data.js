@@ -20,8 +20,8 @@ const SITE = {
   // 프로필 사진 경로. 비워두면 플레이스홀더가 표시됩니다. 예: 'assets/img/profile.jpg'
   photo: 'assets/img/profile.jpg',
 
-  // CV PDF 경로. 비워두면 "Download Full CV" 버튼이 준비중 안내를 띄웁니다. 예: 'assets/Doohyun_Jason_Lee_CV.pdf'
-  cvUrl: 'assets/Doohyun_Jason_Lee_CV.pdf',
+  // CV PDF 경로. 비워두면 "Download Full CV" 버튼이 준비중 안내를 띄웁니다. 예: 'assets/Jason_Lee_CV.pdf'
+  cvUrl: 'assets/Jason_Lee_CV.pdf',
 
   links: {
     scholar: 'https://scholar.google.com/citations?user=cY0rYp0AAAAJ&hl=en',
@@ -79,7 +79,7 @@ const INTERESTS = [
     icon: 'assets/img/packaging-icon.webp',
     background: 'assets/img/packaging.webp',
     short:
-      '2.5D/3D heterogeneous integration and system-technology co-\u2060optimization, covering interconnect technology and signal/power integrity.',
+      'Chiplets and memory stacks integrated in 2.5D/3D\u00A0packages, with interconnects, signal integrity and power delivery co-\u2060designed at the system level.',
     keywords: [
       '2.5D/3D Heterogeneous Integration',
       'System-Technology Co-\u2060Optimization (STCO)',
@@ -93,7 +93,7 @@ const INTERESTS = [
     icon: 'assets/img/optics-icon.webp',
     background: 'assets/img/optics.webp',
     short:
-      '3D interconnect technologies and thermal management for next-generation high-performance electronic systems.',
+      'Fine-\u2060pitch interconnects using TSVs, bridge chiplets and glass substrates, along with cooling structures for stacked dies and interconnects for cryogenic systems.',
     keywords: [
       'High-Density TSVs',
       'Bridge Chiplets & Glass\u00A0Substrates',
@@ -107,7 +107,7 @@ const INTERESTS = [
     icon: 'assets/img/flexible-icon.webp',
     background: 'assets/img/flexible.webp',
     short:
-      'Electronic materials and thin-film devices for bio-integrated electronics, including wearable and implantable devices for biomedical applications.',
+      'Silicon nanomembranes and other thin-\u2060film materials made into soft, flexible devices for wearable and implantable biomedical systems.',
     keywords: ['Electronic Materials & Thin-\u2060Film\u00A0Devices', 'Bio-Integrated Electronics', 'Silicon Nanomembranes', 'Wearable / Implantable Devices for\u00A0Biomedical\u00A0Applications'],
   },
 ];

@@ -20,7 +20,7 @@
 
 ## 파일 교체
 
-- CV: `assets/Doohyun_Jason_Lee_CV.pdf` 에 같은 이름으로 덮어쓰기
+- CV: `assets/Jason_Lee_CV.pdf` 에 같은 이름으로 덮어쓰기
 - 프로필 사진: `assets/img/profile.jpg` 에 같은 이름으로 덮어쓰기
 
 ## 사이트에 반영하기
