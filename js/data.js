@@ -107,7 +107,7 @@ const INTERESTS = [
     icon: 'assets/img/flexible-icon.webp',
     background: 'assets/img/flexible.webp',
     short:
-      'Silicon nanomembranes and other thin-\u2060film materials made into soft, flexible devices for wearable and implantable biomedical systems.',
+      'CMOS-\u2060compatible processing of silicon nanomembranes and electronic materials into thin-\u2060film devices that overcome the limits of rigid electronics in biomedical and healthcare applications.',
     keywords: ['Electronic Materials & Thin-\u2060Film\u00A0Devices', 'Bio-Integrated Electronics', 'Silicon Nanomembranes', 'Wearable / Implantable Devices for\u00A0Biomedical\u00A0Applications'],
   },
 ];
