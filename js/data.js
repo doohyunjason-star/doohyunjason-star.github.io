@@ -494,7 +494,7 @@ const EDUCATION = [
     institution: 'Georgia Institute of Technology, USA',
     degree: 'Ph.D. Student in Electrical and Computer Engineering',
     advisor: 'Muhannad S. Bakir',
-    period: 'Sep. 2026 – Present',
+    period: 'Aug. 2026 – Present',
     logo: 'assets/img/gatech-logo.webp',
     affil: 'gatech',
     current: true,
