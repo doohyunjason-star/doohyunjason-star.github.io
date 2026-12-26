@@ -2026,6 +2026,18 @@ main {
   text-wrap: balance;
 }
 
+/* 최종 학점 라벨 (COURSEWORK.grade) — Education 의 기간 라벨(.date)과 같은 모양 */
+.cw-grade {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  background: var(--bg);
+  border-radius: 100px;
+}
+.cw-grade strong { font-weight: 700; color: var(--cw-ink); }
+
 .cw-overview { font-size: 0.92rem; line-height: 1.65; color: var(--text-secondary); }
 .cw-items { margin-top: 16px; }
 .cw-item {

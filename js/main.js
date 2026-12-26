@@ -460,6 +460,7 @@
       <article class="cw-card" data-reveal>
         <div class="cw-head">
           <h3 class="cw-title">${escapeHtml(c.title)}</h3>
+          ${c.grade ? `<span class="cw-grade">Grade: <strong>${escapeHtml(c.grade)}</strong></span>` : ''}
         </div>
         <div class="cw-body">
           <p class="cw-overview">${rich(c.overview)}</p>

@@ -532,6 +532,7 @@ const EXPERIENCE = [
 /* ==========================================================================
    Relevant Coursework — Personal / CV 탭의 과목 카드 (과목 하나 = 카드 하나, 배열 순서대로 표시)
    title    : 과목명
+   grade    : 최종 학점 (선택) — 과목명 아래에 작은 라벨로 표시
    overview : 과목에서 다룬 내용 한 문장
    items    : 세부 항목 — label(굵은 머리말) + text
    overview 와 text 안에서 **키워드** 처럼 별표 두 개로 감싸면 굵게 표시됩니다.
@@ -539,6 +540,7 @@ const EXPERIENCE = [
 const COURSEWORK = [
   {
     title: 'Microelectronic Systems Packaging',
+    grade: 'A',
     overview:
       'Die interconnect technologies, various package substrates, 2.5D/3D heterogeneous integration, electrical and thermal modeling of advanced packages.',
     items: [
@@ -548,6 +550,7 @@ const COURSEWORK = [
   },
   {
     title: 'Advanced Glass-Core Packaging',
+    grade: 'A',
     overview:
       'Glass interposers and package substrates for 2.5D/3D heterogeneous integration, integrated passives, build-up dielectrics and metallization, thermo-mechanical reliability.',
     items: [
@@ -557,6 +560,7 @@ const COURSEWORK = [
   },
   {
     title: 'Photonics for AI',
+    grade: 'A',
     overview:
       'AI data-center network architectures, optical interconnects and DSP, photonic devices on silicon and emerging platforms, PDK-based photonic IC design.',
     items: [
